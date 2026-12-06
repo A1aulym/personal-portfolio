@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const ctx=vm.createContext({});vm.runInContext(fs.readFileSync('translations.js','utf8')+'\nthis.dict=translations;',ctx);const dict=ctx.dict;
+const script=fs.readFileSync('script.js','utf8'),html=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('styles.css','utf8');
+const render=script.slice(script.indexOf('function renderProjects()'),script.indexOf('function renderMediaFilters()'));const result={};
+for(const lang of ['en','kk','ru']){
+ const d=dict[lang],items=d.projects.items;assert.equal(items.length,12);assert.equal(items[0].links.length,2);assert.equal(items.filter(p=>p.name.startsWith('Smart Campus')).length,1);assert.ok(items[5].tech.includes('Pygame'));assert.ok(items[6].tech.includes('PostgreSQL'));assert.equal(items.slice(5,11).filter(p=>p.repo||p.links).length,0);assert.equal(d.media.items.length,39);
+ for(const p of items)for(const key of ['name','category','desc','detail','features'])assert.ok(p[key],lang+': '+key);
+ for(const m of html.matchAll(/data-i18n="([^"]+)"/g)){const val=m[1].split('.').reduce((a,b)=>a?.[b],d);assert.equal(typeof val,'string',lang+': '+m[1]);}
+ const grid={innerHTML:''};vm.runInNewContext(render+'\nrenderProjects()', {projectGrid:grid,t:k=>k.split('.').reduce((a,b)=>a[b],d),escapeHtml:x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')});assert.equal((grid.innerHTML.match(/<article /g)||[]).length,12);assert.ok(!grid.innerHTML.includes('undefined'));assert.equal((grid.innerHTML.match(/rel="noopener noreferrer"/g)||[]).length,7);result[lang]={projectCards:12,pythonCards:6,media:39,rendered:true,staticTranslationKeys:true};
+}
+const awardSlice=script.slice(script.indexOf('const achievementData ='),script.indexOf('const awardScans'));const awards=vm.runInNewContext(awardSlice+'\nachievementData');assert.equal(awards.length,23);assert.ok(!awards.some(a=>a.key==='unt2024'||a.key==='volunteering1'));
+assert.ok(!fs.existsSync('dist/assets/awards'));assert.ok(!fs.existsSync('dist/assets/editorial/volunteer-letters.webp'));assert.ok(!/119\s*(?:out of|\/|из)\s*140|48\/50|42\/50/.test(fs.readFileSync('translations.js','utf8')));
+for(const m of (html+'\n'+script+'\n'+fs.readFileSync('artwork.js','utf8')).matchAll(/\.\/assets\/[\w./-]+\.(?:webp|jpg|png)/g)){assert.ok(fs.existsSync(m[0]),m[0]);assert.ok(fs.existsSync('dist/'+m[0]),m[0]);}
+const figure=html.match(/<figure class="reading-illustrations">[\s\S]*?<\/figure>/)[0];assert.equal((figure.match(/<img /g)||[]).length,3);assert.ok(css.includes('.life-feature .reading-images img'));assert.ok(html.includes('data-palette-toggle'));
+result.awards=awards.length;result.readingImages=3;result.build='pass';result.browser='Not executed for Phase 15; browser interaction and responsive inspection pending';result.python='Static source review; not executed';fs.writeFileSync('docs/final-evidence/phase15-results.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));
