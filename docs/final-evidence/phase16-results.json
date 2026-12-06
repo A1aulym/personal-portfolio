@@ -1,0 +1,24 @@
+{
+  "en": {
+    "projects": 12,
+    "pygameLinks": 5,
+    "media": 39
+  },
+  "kk": {
+    "projects": 12,
+    "pygameLinks": 5,
+    "media": 39
+  },
+  "ru": {
+    "projects": 12,
+    "pygameLinks": 5,
+    "media": 39
+  },
+  "awards": 23,
+  "awardVisuals": 22,
+  "initialMedia": 10,
+  "mediaStep": 10,
+  "build": "pass",
+  "browser": "Not executed",
+  "links": "Source paths confirmed from owner ZIP; live access unverified"
+}

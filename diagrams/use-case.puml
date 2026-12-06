@@ -1,0 +1,45 @@
+@startuml
+left to right direction
+skinparam monochrome true
+skinparam shadowing false
+
+actor Visitor
+
+rectangle "Ayaulym Boshay Portfolio" {
+  usecase "Read personal introduction" as UC1
+  usecase "Review education history" as UC2
+  usecase "Explore academic subjects" as UC3
+  usecase "Read project overview" as UC4
+  usecase "Read interests and career direction" as UC5
+  usecase "Choose English, Kazakh or Russian" as UC6
+  usecase "Navigate between sections" as UC7
+  usecase "Open GitHub profile" as UC8
+  usecase "Read privacy statement" as UC9
+  usecase "Filter achievement categories" as UC10
+  usecase "View photo memories" as UC11
+  usecase "Read future plans" as UC12
+  usecase "Browse photo albums" as UC13
+  usecase "Open project repositories" as UC14
+  usecase "Search media collection" as UC15
+  usecase "Expand education details" as UC16
+  usecase "Expand achievement details" as UC17
+}
+
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+Visitor --> UC7
+Visitor --> UC8
+Visitor --> UC9
+Visitor --> UC10
+Visitor --> UC11
+Visitor --> UC12
+Visitor --> UC13
+Visitor --> UC14
+Visitor --> UC15
+Visitor --> UC16
+Visitor --> UC17
+@enduml

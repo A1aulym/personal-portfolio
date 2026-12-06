@@ -1,0 +1,21 @@
+flowchart LR
+  Visitor[Visitor]
+  Page[index.html\nSemantic page structure]
+  Styles[styles.css\nEditorial responsive design]
+  Behavior[script.js\nLanguage, menu, albums, media, projects and reveal behavior]
+  Dictionary[translations.js\nEnglish · Kazakh · Russian]
+  Portrait[assets/portrait photograph]
+  Editorial[assets/editorial\nEight metadata-stripped memory photographs]
+  Storage[(Browser localStorage\nlanguage preference)]
+  GitHub[GitHub profile\nexternal professional contact]
+  Repos[GitHub repositories\nproject source code]
+
+  Visitor --> Page
+  Page --> Styles
+  Page --> Behavior
+  Behavior --> Dictionary
+  Behavior --> Storage
+  Page --> Portrait
+  Page --> Editorial
+  Visitor --> GitHub
+  Visitor --> Repos

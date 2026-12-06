@@ -1,0 +1,22 @@
+{
+  "en": {
+    "cards": 7,
+    "links": 8,
+    "rendered": true
+  },
+  "kk": {
+    "cards": 7,
+    "links": 8,
+    "rendered": true
+  },
+  "ru": {
+    "cards": 7,
+    "links": 8,
+    "rendered": true
+  },
+  "readingPanel": {
+    "localImages": 4,
+    "collectionAnchor": true
+  },
+  "browser": "Not run for this phase; static render checks only"
+}

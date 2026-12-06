@@ -1,0 +1,13 @@
+{
+  "staticChecks": {
+    "awardRecords": true,
+    "scanMap": true,
+    "scanFiles": true,
+    "instagram": true,
+    "fourFacts": true,
+    "translations": true,
+    "manifest": true
+  },
+  "browser": "NOT RUN — navigation blocked by administrator in environment",
+  "artwork": "NOT RUN — external network unavailable"
+}

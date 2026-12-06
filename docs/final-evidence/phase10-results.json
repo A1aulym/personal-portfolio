@@ -1,0 +1,21 @@
+[
+  {
+    "language": "en",
+    "checks": "translation, 9 subject tags, UNT score, media 8→16→8, no overflow at 360/768/1440",
+    "status": "PASS"
+  },
+  {
+    "language": "ru",
+    "checks": "translation, 9 subject tags, UNT score, media 8→16→8, no overflow at 360/768/1440",
+    "status": "PASS"
+  },
+  {
+    "language": "kk",
+    "checks": "translation, 9 subject tags, UNT score, media 8→16→8, no overflow at 360/768/1440",
+    "status": "PASS"
+  },
+  {
+    "check": "Dance link selects dance awards",
+    "status": "PASS"
+  }
+]

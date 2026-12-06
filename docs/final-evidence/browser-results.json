@@ -1,0 +1,95 @@
+{
+  "method": "offline inline preview (identical content and scripts; assets embedded)",
+  "results": [
+    {
+      "test": "T01 startup and dynamic rendering",
+      "result": "PASS",
+      "detail": "5 projects, 5 albums, 21 awards, 8 initial media cards"
+    },
+    {
+      "test": "T02 static translation key coverage",
+      "result": "PASS",
+      "detail": "All 180 DOM translation entries resolved in each language"
+    },
+    {
+      "test": "T03 language switching",
+      "result": "PASS",
+      "detail": "en, ru, kk: html lang, selected controls and dynamic cards"
+    },
+    {
+      "test": "T04 anchor navigation",
+      "result": "PASS",
+      "detail": "All local links resolve; 10 sections"
+    },
+    {
+      "test": "T05 responsive width matrix",
+      "result": "PASS",
+      "detail": "21 language / width combinations, no horizontal overflow"
+    },
+    {
+      "test": "T06 mobile navigation and keyboard",
+      "result": "PASS",
+      "detail": "402px, three languages, inert closed menu, Escape and focus restoration"
+    },
+    {
+      "test": "T07 subject details",
+      "result": "PASS",
+      "detail": "9 topics × 3 languages; all expand and collapse"
+    },
+    {
+      "test": "T08 timeline disclosure",
+      "result": "PASS",
+      "detail": "Four stages, expandable narrative and correct state label"
+    },
+    {
+      "test": "T09 photo albums / all image assets",
+      "result": "PASS",
+      "detail": "24 photo opens including all 8 photos in each language; captions and focus"
+    },
+    {
+      "test": "T10 projects",
+      "result": "PASS",
+      "detail": "Five project cards, four valid-looking HTTPS repo links, no undefined URL, details open"
+    },
+    {
+      "test": "T11 media filtering and search",
+      "result": "PASS",
+      "detail": "36 items; category counts 4/6/7/13/6, search across languages, no-match, clear, show more"
+    },
+    {
+      "test": "T12 media detail and external search action",
+      "result": "PASS",
+      "detail": "Detail modal opens, explicit external search URL, closes and returns focus"
+    },
+    {
+      "test": "T13 achievement filters and details",
+      "result": "PASS",
+      "detail": "21 awards / 5 filters / 3 languages; featured action and award metadata"
+    },
+    {
+      "test": "T14 future layout",
+      "result": "PASS",
+      "detail": "Five themes in three languages, proper text column on mobile and desktop"
+    },
+    {
+      "test": "T15 portrait and semantic checks",
+      "result": "PASS",
+      "detail": "Portrait loads; one h1; meaningful nonempty alt text"
+    },
+    {
+      "test": "T16 reading progress and back-to-top",
+      "result": "PASS",
+      "detail": "Progress indicator and return to top"
+    },
+    {
+      "test": "T17 storage behavior",
+      "result": "PASS",
+      "detail": "Storage-blocked fallback verified at startup; persistence requires real origin (not claimed)"
+    },
+    {
+      "test": "T18 runtime errors",
+      "result": "PASS",
+      "detail": "No uncaught JavaScript exceptions in executed checks"
+    }
+  ]
+}

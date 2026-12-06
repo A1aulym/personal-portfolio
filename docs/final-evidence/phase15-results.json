@@ -1,0 +1,28 @@
+{
+  "en": {
+    "projectCards": 12,
+    "pythonCards": 6,
+    "media": 39,
+    "rendered": true,
+    "staticTranslationKeys": true
+  },
+  "kk": {
+    "projectCards": 12,
+    "pythonCards": 6,
+    "media": 39,
+    "rendered": true,
+    "staticTranslationKeys": true
+  },
+  "ru": {
+    "projectCards": 12,
+    "pythonCards": 6,
+    "media": 39,
+    "rendered": true,
+    "staticTranslationKeys": true
+  },
+  "awards": 23,
+  "readingImages": 3,
+  "build": "pass",
+  "browser": "Not executed for Phase 15; browser interaction and responsive inspection pending",
+  "python": "Static source review; not executed"
+}

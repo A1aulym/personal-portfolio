@@ -1,0 +1,29 @@
+{
+  "en": {
+    "media": 39,
+    "books": 7,
+    "metadata": "pass"
+  },
+  "kk": {
+    "media": 39,
+    "books": 7,
+    "metadata": "pass"
+  },
+  "ru": {
+    "media": 39,
+    "books": 7,
+    "metadata": "pass"
+  },
+  "gallery": 14,
+  "awards": {
+    "records": 25,
+    "images": 23
+  },
+  "artwork": {
+    "posters": 39,
+    "future": 5,
+    "dance": 3
+  },
+  "browser": "NOT RUN: Chromium rejected local navigation (ERR_BLOCKED_BY_ADMINISTRATOR)",
+  "build": "pass"
+}
